@@ -1,0 +1,1 @@
+Custom Convolutional Neural Network (ConvNet) implementation for African and Asian elephant image classification using Python and TensorFlow/Keras. Includes model architecture, training, evaluation, and performance results.
